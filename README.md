@@ -1,0 +1,21 @@
+# X-Ray Lab VR and DP-2 Factory (Windows)
+
+Two radiation lab games for a Windows PC, played on a Quest headset through Quest Link.
+
+## Install
+
+1. On the PC, install the **Meta Quest Link** app and connect the headset by cable or Air Link.
+2. On this page open **Releases** (right-hand side) and download `XRayLabVR-Windows.zip` and `DP2Factory-Windows.zip`.
+3. Right-click each zip, choose **Extract All**, and open the new folder. Don't run the game from inside the zip.
+4. In the headset, start Quest Link so you are in the Link home.
+5. On the PC, double-click **Play in VR (Quest Link).bat**.
+
+**"Windows protected your PC"**: click **More info**, then **Run anyway**. It appears because the games aren't signed.
+
+**The first start is slow.** X-Ray Lab needs about half a minute to load, and longer on a slower PC.
+
+**It opens on the PC but not in the headset:** close the game. In the Meta Quest Link app go to Settings > General and set Meta Quest Link as the active OpenXR runtime. Go back to the Link home in the headset and start the game again.
+
+**No headset:** use **Play without headset.bat**.
+
+How to play: see [GUIDE.md](GUIDE.md). The same guide is in each zip.

@@ -1,0 +1,73 @@
+# How to play
+
+Both games use the same controls.
+
+## VR controls
+
+| Do this | With this |
+|---|---|
+| Walk | Left stick |
+| Turn | Right stick |
+| Sprint | Click the right stick while walking |
+| Pick something up and keep it | Tap grip. Tap grip again to let go |
+| Hold something only while squeezing | Hold grip |
+| Press a button, flip a switch, use a tool | Touch it and pull the trigger |
+| Turn a knob | Hold grip on the knob and twist your wrist |
+| Open or close the spawn menu | A or X |
+| Crouch | B |
+| Headlamp on or off | Click the left stick |
+| Reset the room | Y. This puts everything back, so don't press it by accident |
+| Put something in your pocket | Hold it at your hip and press A or X, then A or X again for yes (B or Y for no) |
+| Take it back out | Empty hand at your hip, press grip |
+
+## Mouse and keyboard
+
+| Do this | With this |
+|---|---|
+| Walk / run / crouch | WASD / hold Shift / C |
+| Look | Mouse (click the window first) |
+| Pick up or drop | Left click |
+| Turn what you hold | Hold right mouse and move |
+| Move it closer or further | Mouse wheel |
+| Use a switch, knob, button or tool, or put on protective gear | E |
+| Spawn menu | M or Tab |
+| Headlamp | L |
+| Put in pocket / take out | Q / Shift+Q |
+| Reset the room | R |
+| Full screen / free the mouse / hide the help text | F11 / Esc / H |
+
+## Your first five minutes
+
+1. Open the spawn menu. The tabs hold meters, probes, sources, tools and more. Pick one and it appears in front of you.
+2. Spawn a meter, for example a RadiaCode or a Ludlum, and pick it up. If it has an on/off switch or a range knob, set that first.
+3. See what it reads with nothing around. That is the background.
+4. Spawn a source and move the meter closer. Twice as far away gives about a quarter of the reading.
+5. Put lead between them and watch the reading drop.
+
+## X-Ray Lab VR
+
+**Getting in.** You start outside a yellow lead-lined door. Put on the dosimeter (EPD), goggles and lab coat from the shelf by holding each one to your body, then use the reader by the door. The yellow key switch next to the reader skips the check.
+
+**The jobs board.** It has dozens of jobs, such as finding hidden sources, plugging a gap in a lead castle and checking a dose calibrator. Start with **TRAINING: FIRST STEPS**. Most jobs end when you press CHECK JOB.
+
+**The X-ray set.** Put the crocodile clip from the filament battery on the tube's filament pin, set the kV and mA, and fire it. Hold an object between the tube and the fluorescent screen to see inside it. Stay out of the beam.
+
+**Taking meters apart.** Use the screwdriver on the screws, then pull the trigger on covers and lids.
+
+**If a meter breaks.** Meters can break when dropped from high up. Lay it on the mat on the repair bench and press REPAIR.
+
+**Charging.** RadiaCodes, AlphaHounds and other lithium meters run down. Lay them on the USB charging mat on the same bench. The other meters never run out.
+
+**Handling strong sources.** Use tongs, not your hand, and put the source in a lead pig with its lid on.
+
+## DP-2 Factory
+
+An abandoned Soviet factory that made radiation meters.
+
+- You start in the lab. The factory is through the doorway on the lab's south side.
+- It is dark in there. Use the headlamp, and bring a meter.
+- The old radium paint shop is contaminated. A pancake or alpha probe shows it best when held close to the surface.
+- In the yard, a cage in the pithead hut goes down to a uranium mine. Break ore out of the walls with the pickaxe, and look for glowing minerals with the UV torch.
+- **Sending things to X-Ray Lab:** put what you found in the van in the yard, or keep it in your hands or pockets, and press the big green button behind the van. It is in X-Ray Lab's delivery room the next time you start that game on the same PC.
+
+The radiation is simulated. Readings are game estimates, so don't use them for real safety decisions.
