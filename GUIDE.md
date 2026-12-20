@@ -73,7 +73,7 @@ It appears on your left wrist when you put on the dosimeter (EPD). Grip it with 
 
 **The X-ray set.** Put the crocodile clip from the filament battery on the tube's filament pin, set the kV and mA, and fire it. Hold an object between the tube and the fluorescent screen to see inside it. Stay out of the beam.
 
-**Taking meters apart.** Use the screwdriver on the screws, then pull the trigger on covers and lids.
+**Taking meters apart.** Hold the meter and press the menu button (A or X, M on PC) twice quickly. The first cover comes off. Each further double press takes off the next piece, and you can take the pieces lying beside it with your free hand. When everything is off, a double press puts it back together. The screwdriver still works too.
 
 **If a meter breaks.** Meters can break when dropped from high up. Lay it on the mat on the repair bench and press REPAIR.
 
