@@ -44,6 +44,27 @@ Both games use the same controls.
 4. Spawn a source and move the meter closer. Twice as far away gives about a quarter of the reading.
 5. Put lead between them and watch the reading drop.
 
+## Play together
+
+Up to four people can be in the same game. Everybody needs the same version of the same game.
+
+1. Open the spawn menu. The PLAY TOGETHER panel is on its right side.
+2. One person presses **HOST A GAME**. That copies a code. Send it to your friends, for example in a chat.
+3. The others copy that code on their PC and press **JOIN (paste code)**.
+4. Join first, then start using meters. Otherwise their switches can be set differently for each of you.
+
+You see each other and share the meters, sources and other things. You hear a friend's meter from where it is.
+
+**Talking.** Just talk. Your PC turns it into text and your friends read it above your head. Your voice is never sent, only the text. It understands English. The microphone is only on while somebody is with you. Turn it off with the **TALK** button on the same panel. If nothing appears, check that Windows lets desktop apps use the microphone (Settings > Privacy > Microphone).
+
+**Not shared:** jobs, the X-ray set, doors and room switches, taking things apart, and the mine walls.
+
+**Your look and name** can be changed on the panel too. To type a name, use the PC keyboard.
+
+## The wrist dosimeter (VR)
+
+It appears on your left wrist when you put on the dosimeter (EPD). Grip it with your right hand to take it off, and let go of it at your wrist to put it back on. It shows skin dose, accumulated skin dose, H10 dose and accumulated H10 dose, measured where it is.
+
 ## X-Ray Lab VR
 
 **Getting in.** You start outside a yellow lead-lined door. Put on the dosimeter (EPD), goggles and lab coat from the shelf by holding each one to your body, then use the reader by the door. The yellow key switch next to the reader skips the check.

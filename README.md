@@ -16,6 +16,8 @@ Two radiation lab games for a Windows PC, played on a Quest headset through Ques
 
 **It opens on the PC but not in the headset:** close the game. In the Meta Quest Link app go to Settings > General and set Meta Quest Link as the active OpenXR runtime. Go back to the Link home in the headset and start the game again.
 
+**"Talking doesn't work on this PC":** install Microsoft's free Visual C++ runtime from https://aka.ms/vs/17/release/vc_redist.x64.exe and start the game again. Everything else works without it.
+
 **No headset:** use **Play without headset.bat**.
 
 How to play: see [GUIDE.md](GUIDE.md). The same guide is in each zip.
