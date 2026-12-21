@@ -49,8 +49,9 @@ Both games use the same controls.
 Up to four people can be in the same game. Everybody needs the same version of the same game.
 
 1. Open the spawn menu. The PLAY TOGETHER panel is on its right side.
-2. One person presses **HOST A GAME**. That copies a code. Send it to your friends, for example in a chat.
-3. The others copy that code on their PC and press **JOIN (paste code)**.
+2. One person presses **HOST A GAME**. The panel shows a 4-digit code. Tell it to your friends.
+3. The others press **JOIN (type code)** and type the 4 digits on the keypad next to the panel.
+   If the code service can't be reached, the host's game copies a long code instead. Send it in a chat; the friend copies it on their PC and presses **PASTE** on the keypad.
 4. Join first, then start using meters. Otherwise their switches can be set differently for each of you.
 
 You see each other and share the meters, sources and other things. You hear a friend's meter from where it is.
