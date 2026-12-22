@@ -46,7 +46,7 @@ Both games use the same controls.
 
 ## Play together
 
-Up to four people can be in the same game. Everybody needs the same version of the same game (v1.5 can't join older ones).
+Up to four people can be in the same game. Everybody needs the same version of the same game (v1.6 can't join older ones).
 
 1. Open the spawn menu. The PLAY TOGETHER panel is on its right side.
 2. One person presses **HOST A GAME**. The panel shows a 4-digit code. Tell it to your friends.
