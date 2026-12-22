@@ -46,7 +46,7 @@ Both games use the same controls.
 
 ## Play together
 
-Up to four people can be in the same game. Everybody needs the same version of the same game.
+Up to four people can be in the same game. Everybody needs the same version of the same game (v1.5 can't join older ones).
 
 1. Open the spawn menu. The PLAY TOGETHER panel is on its right side.
 2. One person presses **HOST A GAME**. The panel shows a 4-digit code. Tell it to your friends.
@@ -56,7 +56,11 @@ Up to four people can be in the same game. Everybody needs the same version of t
 
 You see each other and share the meters, sources and other things. You hear a friend's meter from where it is.
 
-**Talking.** Just talk. Your PC turns it into text and your friends read it above your head. Your voice is never sent, only the text. It understands English. The microphone is only on while somebody is with you. Turn it off with the **TALK** button on the same panel. If nothing appears, check that Windows lets desktop apps use the microphone (Settings > Privacy > Microphone).
+**Talking as text.** Hold the right stick in while you talk (V on the keyboard). Your PC turns it into text and your friends read it above your head. It understands English. Nothing you say without holding it is listened to. Turn it off with the **TALK** button on the same panel. If nothing appears, check that Windows lets desktop apps use the microphone (Settings > Privacy > Microphone).
+
+**Talking with your voice.** Press **MY VOICE** on the PLAY TOGETHER panel to switch it on. It is off until you do, every time you start the game. Then hold the right stick in (V on the keyboard) and the others hear you. Some players only send text, so you won't hear everybody.
+
+**Your own things.** Everybody can spawn their own meters, even the same kind. You all see them and can use each other's. Clearing only removes your own.
 
 **Not shared:** jobs, the X-ray set, doors and room switches, taking things apart, and the mine walls.
 
