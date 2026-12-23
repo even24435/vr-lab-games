@@ -15,8 +15,8 @@ Both games use the same controls.
 | Turn a knob | Hold grip on the knob and twist your wrist |
 | Open or close the spawn menu | A or X |
 | Crouch | B |
-| Headlamp on or off | Click the left stick |
-| Reset the room | Y. This puts everything back, so don't press it by accident |
+| Headlamp on or off | Click the left stick briefly |
+| Talk to your friends | Hold the left stick in |
 | Put something in your pocket | Hold it at your hip and press A or X, then A or X again for yes (B or Y for no) |
 | Take it back out | Empty hand at your hip, press grip |
 
@@ -46,7 +46,7 @@ Both games use the same controls.
 
 ## Play together
 
-Up to four people can be in the same game. Everybody needs the same version of the same game (v1.6 can't join older ones).
+Up to four people can be in the same game. Everybody needs the same version of the same game (v1.7 can't join older ones).
 
 1. Open the spawn menu. The PLAY TOGETHER panel is on its right side.
 2. One person presses **HOST A GAME**. The panel shows a 4-digit code. Tell it to your friends.
@@ -56,15 +56,23 @@ Up to four people can be in the same game. Everybody needs the same version of t
 
 You see each other and share the meters, sources and other things. You hear a friend's meter from where it is.
 
-**Talking as text.** Hold the right stick in while you talk (V on the keyboard). Your PC turns it into text and your friends read it above your head. It understands English. Nothing you say without holding it is listened to. Turn it off with the **TALK** button on the same panel. If nothing appears, check that Windows lets desktop apps use the microphone (Settings > Privacy > Microphone).
+**Talking as text.** Hold the left stick in while you talk (V on the keyboard). Your PC turns it into text and your friends read it above your head. It understands English. Nothing you say without holding it is listened to. Turn it off with the **TALK** button on the same panel. If nothing appears, check that Windows lets desktop apps use the microphone (Settings > Privacy > Microphone).
 
-**Talking with your voice.** Press **MY VOICE** on the PLAY TOGETHER panel to switch it on. It is off until you do, every time you start the game. Then hold the right stick in (V on the keyboard) and the others hear you. Some players only send text, so you won't hear everybody.
+**Talking with your voice.** Press **MY VOICE** on the PLAY TOGETHER panel to switch it on. It is off until you do, every time you start the game. Then hold the left stick in (V on the keyboard) and the others hear you. Some players only send text, so you won't hear everybody.
 
 **Your own things.** Everybody can spawn their own meters, even the same kind. You all see them and can use each other's. Clearing only removes your own.
 
 **Not shared:** jobs, the X-ray set, doors and room switches, taking things apart, and the mine walls.
 
 **Your look and name** can be changed on the panel too. To type a name, use the PC keyboard.
+
+## Photos and videos
+
+**The photo camera** is in the spawn menu. Hold it and pull the trigger to take a photo. Right hand: push the stick up or down to zoom. Left hand: Y shows your photos. Use your free hand for the dials (time, ISO, exposure) and the buttons, including the movie button. Close to a strong source or in the X-ray beam you get bright specks on the picture, most at high ISO. On the PC, while you hold it: E photo, Z zoom, I ISO, T time, V exposure, B look at photos, N movie.
+
+**Recording the game.** The red button on the recorder in the room with the protective gear records what you see and hear, until you press it again. F9 on the keyboard does the same. Your microphone is never in the video.
+
+Everything is saved on your PC, in a folder called **VR Lab** in your Pictures. If that drive is nearly full or Pictures is in OneDrive, it is in your user folder or on another drive (D:, for example).
 
 ## The wrist dosimeter (VR)
 
@@ -94,6 +102,6 @@ An abandoned Soviet factory that made radiation meters.
 - It is dark in there. Use the headlamp, and bring a meter.
 - The old radium paint shop is contaminated. A pancake or alpha probe shows it best when held close to the surface.
 - In the yard, a cage in the pithead hut goes down to a uranium mine. Break ore out of the walls with the pickaxe, and look for glowing minerals with the UV torch.
-- **Sending things to X-Ray Lab:** put what you found in the van in the yard, or keep it in your hands or pockets, and press the big green button behind the van. It is in X-Ray Lab's delivery room the next time you start that game on the same PC.
+- **Sending things to X-Ray Lab:** put what you found in the van in the yard, or keep it in your hands or pockets, and press the big green button behind the van. It is in X-Ray Lab's delivery room the next time you start that game on the same PC. This works when you play together too: things go to the PC of whoever pressed the button.
 
 The radiation is simulated. Readings are game estimates, so don't use them for real safety decisions.
