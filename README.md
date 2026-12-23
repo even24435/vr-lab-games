@@ -1,11 +1,11 @@
-# X-Ray Lab VR and DP-2 Factory (Windows)
+# X-Ray Lab VR, DP-2 Factory and Sandbox VR (Windows)
 
-Two radiation lab games for a Windows PC, played on a Quest headset through Quest Link.
+Two radiation lab games and a fighting sandbox for a Windows PC, played on a Quest headset through Quest Link.
 
 ## Install
 
 1. On the PC, install the **Meta Quest Link** app and connect the headset by cable or Air Link.
-2. On this page open **Releases** (right-hand side) and download `XRayLabVR-Windows.zip` and `DP2Factory-Windows.zip`.
+2. On this page open **Releases** (right-hand side) and download the zips you want: `XRayLabVR-Windows.zip`, `DP2Factory-Windows.zip`, `SandboxVR-Windows.zip`.
 3. Right-click each zip, choose **Extract All**, and open the new folder. Don't run the game from inside the zip.
 4. In the headset, start Quest Link so you are in the Link home.
 5. On the PC, double-click **Play in VR (Quest Link).bat**.
@@ -20,4 +20,6 @@ Two radiation lab games for a Windows PC, played on a Quest headset through Ques
 
 **No headset:** use **Play without headset.bat**.
 
-How to play: see [GUIDE.md](GUIDE.md). The same guide is in each zip.
+How to play the two labs: see [GUIDE.md](GUIDE.md). The guide for each game is in its zip.
+
+**Sandbox VR contains strong violence and blood and is for adults.** It is single player for now. The labs can show blood too, but only if the host switches FIGHTING on.

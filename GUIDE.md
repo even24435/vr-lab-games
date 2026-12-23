@@ -46,7 +46,7 @@ Both games use the same controls.
 
 ## Play together
 
-Up to four people can be in the same game. Everybody needs the same version of the same game (v1.7 can't join older ones).
+Up to four people can be in the same game. Everybody needs the same version of the same game (v1.9 can't join older ones).
 
 1. Open the spawn menu. The PLAY TOGETHER panel is on its right side.
 2. One person presses **HOST A GAME**. The panel shows a 4-digit code. Tell it to your friends.
@@ -61,6 +61,8 @@ You see each other and share the meters, sources and other things. You hear a fr
 **Talking with your voice.** Press **MY VOICE** on the PLAY TOGETHER panel to switch it on. It is off until you do, every time you start the game. Then hold the left stick in (V on the keyboard) and the others hear you. Some players only send text, so you won't hear everybody.
 
 **Your own things.** Everybody can spawn their own meters, even the same kind. You all see them and can use each other's. Clearing only removes your own.
+
+**Fighting.** While you play together there is a small board beside the PLAY TOGETHER panel. The host can switch **FIGHTING** on for everybody; it is off until then. Swing an empty fist to punch: faster hits harder. The kitchen knife is under TOOLS in the spawn menu. **SHAKE** switches the shaking of your own view on or off, and **CLEAN BLOOD** cleans everybody. Nobody dies: if you are badly hurt you are slow for a few seconds. Punching needs a headset.
 
 **Not shared:** jobs, the X-ray set, doors and room switches, taking things apart, and the mine walls.
 
