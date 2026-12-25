@@ -153,7 +153,7 @@ def fins(zr,d):       # braces for printing: d=-1 the open side is toward -z (fr
     for sx in (-1,1):
         x=sx*24.5; g=zr+d*.5
         f=yz(x,.9,[(bot,g),(bot,g+d*30),(bot+12,g+d*30),(38,g+d*4),(38,g)])
-        for y in range(-50,40,11): f=f.union(box(x,y,.6,1.0,min(zr-d*.05,g+d*.3),max(zr-d*.05,g+d*.3)))
+        for y in range(-50,40,11): f=f.union(box(x,y,.45,.36,min(zr-d*.05,g+d*.3),max(zr-d*.05,g+d*.3)))
         f=f.union(box(x-sx*3.5,bot+.2,8,.4,min(g+d*3,g+d*31),max(g+d*3,g+d*31)))
         s=f if s is None else s.union(f)
     return s.union(box(0,bot+5,50,10,min(g+d*28,g+d*28.9),max(g+d*28,g+d*28.9)))
