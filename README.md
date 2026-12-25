@@ -23,3 +23,7 @@ Two radiation lab games and a fighting sandbox for a Windows PC, played on a Que
 How to play the two labs: see [GUIDE.md](GUIDE.md). The guide for each game is in its zip.
 
 **Sandbox VR contains strong violence and blood and is for adults.** It is single player for now. The labs can show blood too, but only if the host switches FIGHTING on.
+
+## 3D print: the Zak 2000
+
+The Zak 2000 meter from the games as a printable case for an FNIRSI GC-02 board and an SBM-20 tube, with its sounds: [zak-2000-3d-print](zak-2000-3d-print). Read [README.txt](zak-2000-3d-print/README.txt) first. It has not been tested with a real board yet, and the board makes about 430 V, so read the safety part.
