@@ -27,3 +27,7 @@ How to play the two labs: see [GUIDE.md](GUIDE.md). The guide for each game is i
 ## 3D print: the Zak 2000
 
 The Zak 2000 meter from the games as a printable case for an FNIRSI GC-02 board and an SBM-20 tube, with its sounds: [zak-2000-3d-print](zak-2000-3d-print). Read [README.txt](zak-2000-3d-print/README.txt) first. It has not been tested with a real board yet, and the board makes about 430 V, so read the safety part.
+
+## The ZAK-2000 game files
+
+The same meter as it is in the games: its 3D models (they open in Blender), its code and its click: [zak-2000-game-files](zak-2000-game-files).
