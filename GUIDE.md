@@ -60,6 +60,8 @@ You see each other and share the meters, sources and other things. You hear a fr
 
 **Talking with your voice.** Press **MY VOICE** on the PLAY TOGETHER panel to switch it on. It is off until you do, every time you start the game. Then hold the left stick in (V on the keyboard) and the others hear you. Some players only send text, so you won't hear everybody.
 
+**Nobody hears you?** Press **MIC** under MY VOICE to go through your microphones. The bars next to the name move when the game hears you, as soon as a friend is in your game. AUTO looks for one that works by itself. If it says (no sound), check Settings > Privacy > Microphone in Windows and that the headset isn't muted.
+
 **Your own things.** Everybody can spawn their own meters, even the same kind. You all see them and can use each other's. Clearing only removes your own.
 
 **Fighting.** While you play together there is a small board beside the PLAY TOGETHER panel. The host can switch **FIGHTING** on for everybody; it is off until then. Swing an empty fist to punch: faster hits harder. The kitchen knife is under TOOLS in the spawn menu. **SHAKE** switches the shaking of your own view on or off, and **CLEAN BLOOD** cleans everybody. Nobody dies: if you are badly hurt you are slow for a few seconds. Punching needs a headset.
